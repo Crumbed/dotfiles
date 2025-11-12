@@ -1,0 +1,22 @@
+
+#cursor
+cursor-style = "block"
+cursor-style-blink = false
+cursor-color = "f2f6ef"
+shell-integration-features = "no-cursor"
+mouse-hide-while-typing = true
+
+#colors
+background = "0e0a00"
+foreground = "f2f6ef"
+
+#font
+font-family = "FiraCode Nerd Font Mono"
+font-size = 16
+
+#window
+window-padding-x = 5
+window-padding-y = 5
+gtk-titlebar = false
+term = "xterm-256color"
+background-opacity = 0.7
